@@ -1,0 +1,113 @@
+[
+  {
+    "invoice_id": "INV-7b535041-31b9-43cb-b3aa-801804cd187a",
+    "vendor_id": "V003",
+    "po_id": "PO004",
+    "invoice_number": "INV-3337",
+    "invoice_date": "2016-01-25",
+    "due_date": "2016-01-31",
+    "subtotal_amount": "85.0",
+    "discount": null,
+    "ancillary_charges": null,
+    "tax_rate": "10.0",
+    "tax_amount": "8.5",
+    "total_amount": "93.5",
+    "note": null,
+    "items": [
+      {
+        "item_description": "Web Design",
+        "quantity": 1.0,
+        "unit_price": 85.0,
+        "amount": 85.0,
+        "po_item_id": null,
+        "po_line_number": null
+      }
+    ],
+    "created_at": "2026-12-18T09:28:21.482702Z",
+    "updated_at": "2026-12-18T09:28:21.482702Z",
+    "created_by": "system",
+    "updated_by": "system"
+  },
+  {
+    "invoice_id": "INV-6a911bbd-d7e0-4030-992c-879946f12241",
+    "vendor_id": "V003",
+    "po_id": "PO005",
+    "invoice_number": "INV-3338",
+    "invoice_date": "2026-12-17",
+    "due_date": "2027-01-16",
+    "subtotal_amount": "85.0",
+    "discount": null,
+    "ancillary_charges": null,
+    "tax_rate": "10.0",
+    "tax_amount": "8.46",
+    "total_amount": "93.04",
+    "note": null,
+    "items": [
+      {
+        "item_description": "Backend Design",
+        "quantity": 1.0,
+        "unit_price": 85.0,
+        "amount": 85.0,
+        "po_item_id": null,
+        "po_line_number": null
+      }
+    ],
+    "created_at": "2026-12-18T09:55:10.863310Z",
+    "updated_at": "2026-12-18T09:55:10.863310Z",
+    "created_by": "system",
+    "updated_by": "system"
+  },
+  {
+    "invoice_id": "INV-93bff3b1-b554-4051-b9ad-5a0b5fe6cefc",
+    "vendor_id": "",
+    "po_id": "PO006",
+    "invoice_number": "#1234",
+    "invoice_date": "2030-08-12",
+    "due_date": "2030-09-12",
+    "subtotal_amount": null,
+    "discount": null,
+    "ancillary_charges": null,
+    "tax_rate": null,
+    "tax_amount": "340.0",
+    "total_amount": "4860.0",
+    "note": null,
+    "items": [
+      {
+        "item_description": "LOGO DESIGN",
+        "quantity": 5.0,
+        "unit_price": 200.0,
+        "amount": 1000.0,
+        "po_item_id": null,
+        "po_line_number": null
+      },
+      {
+        "item_description": "PACKAGING DESIGN",
+        "quantity": 4.0,
+        "unit_price": 300.0,
+        "amount": 1200.0,
+        "po_item_id": null,
+        "po_line_number": null
+      },
+      {
+        "item_description": "POSTER DESIGN",
+        "quantity": 10.0,
+        "unit_price": 150.0,
+        "amount": 1500.0,
+        "po_item_id": null,
+        "po_line_number": null
+      },
+      {
+        "item_description": "BROCHURE",
+        "quantity": 10.0,
+        "unit_price": 150.0,
+        "amount": 1500.0,
+        "po_item_id": null,
+        "po_line_number": null
+      }
+    ],
+    "created_at": "2026-12-19T10:02:27.185169Z",
+    "updated_at": "2026-12-19T10:02:27.185169Z",
+    "created_by": "system",
+    "updated_by": "system"
+  }
+]

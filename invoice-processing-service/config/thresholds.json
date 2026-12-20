@@ -1,0 +1,11 @@
+{
+  "confidence_acceptance_threshold": 0.85,
+  "confidence_rejection_threshold": 0.65,
+  "vendor_name_similarity_threshold": 0.80,
+  "variance_acceptance_threshold": 1.0,
+  "variance_rejection_threshold": 3.0,
+  "tax_acceptance_threshold": 1.0,
+  "tax_rejection_threshold": 3.0,
+  "po_eligible_statuses": ["processing", "partially_completed"],
+  "llm_item_matching_enabled": true
+}
