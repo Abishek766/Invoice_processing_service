@@ -1,0 +1,41 @@
+[
+  {
+    "request_id": "REQ-2026-0001",
+    "source_type": "invoice_extraction",
+    "status": "approved",
+    "current_stage": "approval_layer",
+    "review_stage": null,
+    "final_decision": "approved",
+    "created_at": "2026-12-18T09:28:11.681616Z",
+    "updated_at": "2026-12-18T09:28:21.493505Z",
+    "completed_at": "2026-12-18T09:28:21.493498Z",
+    "created_by": "system",
+    "updated_by": "system"
+  },
+  {
+    "request_id": "REQ-2026-0002",
+    "source_type": "invoice_extraction",
+    "status": "approved",
+    "current_stage": "approval_layer",
+    "review_stage": null,
+    "final_decision": "approved",
+    "created_at": "2026-12-18T09:54:24.037176Z",
+    "updated_at": "2026-12-18T09:55:10.918506Z",
+    "completed_at": "2026-12-18T09:55:10.918485Z",
+    "created_by": "system",
+    "updated_by": "system"
+  },
+  {
+    "request_id": "REQ-2026-0003",
+    "source_type": "invoice_extraction",
+    "status": "approved",
+    "current_stage": "po_update",
+    "review_stage": null,
+    "final_decision": "approved",
+    "created_at": "2026-12-19T08:36:39.273420Z",
+    "updated_at": "2026-12-19T10:02:27.200151Z",
+    "completed_at": "2026-12-19T10:02:27.200142Z",
+    "created_by": "system",
+    "updated_by": "system"
+  }
+]

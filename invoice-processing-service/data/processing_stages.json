@@ -1,0 +1,1714 @@
+[
+  {
+    "stage_id": "cab52448-3ab7-4390-b927-5f8ed219f57f",
+    "document_id": "e5cd485d-75fd-4c50-9baf-461a1cd50e18",
+    "request_id": "REQ-2026-0001",
+    "stage_name": "input_validation",
+    "status": "completed",
+    "attempt_number": 1,
+    "started_at": "2026-12-18T09:28:11.698766Z",
+    "completed_at": "2026-12-18T09:28:11.729468Z",
+    "duration_seconds": 0.030702,
+    "metadata": {
+      "message": "file validated; checksum recorded"
+    },
+    "created_at": "2026-12-18T09:28:11.698769Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "f9600d43-2375-4d5b-88dd-a1cc84d31e1c",
+    "document_id": "e5cd485d-75fd-4c50-9baf-461a1cd50e18",
+    "request_id": "REQ-2026-0001",
+    "stage_name": "preprocessing",
+    "status": "completed",
+    "attempt_number": 1,
+    "started_at": "2026-12-18T09:28:11.811796Z",
+    "completed_at": "2026-12-18T09:28:11.834387Z",
+    "duration_seconds": 0.022591,
+    "metadata": {
+      "message": "document stored at uploads\\REQ-2026-0001\\wordpress-pdf-invoice-plugin-sample.pdf"
+    },
+    "created_at": "2026-12-18T09:28:11.811807Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "3b1e6734-6b73-4015-8c05-472163460225",
+    "document_id": "e5cd485d-75fd-4c50-9baf-461a1cd50e18",
+    "request_id": "REQ-2026-0001",
+    "stage_name": "extraction",
+    "status": "completed",
+    "attempt_number": 1,
+    "started_at": "2026-12-18T09:28:18.726050Z",
+    "completed_at": "2026-12-18T09:28:18.747759Z",
+    "duration_seconds": 0.021709,
+    "metadata": {
+      "message": "38 fields extracted"
+    },
+    "created_at": "2026-12-18T09:28:18.726059Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "1f5aa7f9-5ebf-475f-9787-7cdb550f5c69",
+    "document_id": "e5cd485d-75fd-4c50-9baf-461a1cd50e18",
+    "request_id": "REQ-2026-0001",
+    "stage_name": "confidence_score_check",
+    "status": "completed",
+    "attempt_number": 1,
+    "started_at": "2026-12-18T09:28:18.768691Z",
+    "completed_at": "2026-12-18T09:28:18.798582Z",
+    "duration_seconds": 0.029891,
+    "metadata": {
+      "message": "invoice confidence score 97.0% passed the confidence gate"
+    },
+    "created_at": "2026-12-18T09:28:18.768698Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "64fa84d2-18a7-4b1d-a8ea-4c268135b9ec",
+    "document_id": "e5cd485d-75fd-4c50-9baf-461a1cd50e18",
+    "request_id": "REQ-2026-0001",
+    "stage_name": "extraction_coverage_check",
+    "status": "completed",
+    "attempt_number": 1,
+    "started_at": "2026-12-18T09:28:18.850067Z",
+    "completed_at": "2026-12-18T09:28:18.875788Z",
+    "duration_seconds": 0.025721,
+    "metadata": {
+      "message": "extraction coverage 100.0% passed the coverage gate"
+    },
+    "created_at": "2026-12-18T09:28:18.850075Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "64efa04d-0e5e-4074-8233-4a60c4cc265a",
+    "document_id": "e5cd485d-75fd-4c50-9baf-461a1cd50e18",
+    "request_id": "REQ-2026-0001",
+    "stage_name": "required_fields_check",
+    "status": "completed",
+    "attempt_number": 1,
+    "started_at": "2026-12-18T09:28:18.930281Z",
+    "completed_at": "2026-12-18T09:28:18.973229Z",
+    "duration_seconds": 0.042948,
+    "metadata": {
+      "message": "all_present"
+    },
+    "created_at": "2026-12-18T09:28:18.930290Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "c34b328d-41b0-4793-ab03-3dc3829ed0ff",
+    "document_id": "e5cd485d-75fd-4c50-9baf-461a1cd50e18",
+    "request_id": "REQ-2026-0001",
+    "stage_name": "deduction_service_call",
+    "status": "completed",
+    "attempt_number": 1,
+    "started_at": "2026-12-18T09:28:19.023542Z",
+    "completed_at": "2026-12-18T09:28:19.045125Z",
+    "duration_seconds": 0.021583,
+    "metadata": {
+      "message": "skipped: all required fields present"
+    },
+    "created_at": "2026-12-18T09:28:19.023549Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "af47eda2-b5af-46f5-9884-8697318f3079",
+    "document_id": "e5cd485d-75fd-4c50-9baf-461a1cd50e18",
+    "request_id": "REQ-2026-0001",
+    "stage_name": "vendor_validation",
+    "status": "completed",
+    "attempt_number": 1,
+    "started_at": "2026-12-18T09:28:19.083664Z",
+    "completed_at": "2026-12-18T09:28:19.126394Z",
+    "duration_seconds": 0.04273,
+    "metadata": {
+      "message": "vendor 'DEMO - Sliced Invoices' verified successfully"
+    },
+    "created_at": "2026-12-18T09:28:19.083713Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "c9d5dc96-3801-4f33-b1a1-5a5ff1272ff3",
+    "document_id": "e5cd485d-75fd-4c50-9baf-461a1cd50e18",
+    "request_id": "REQ-2026-0001",
+    "stage_name": "invoice_validation",
+    "status": "completed",
+    "attempt_number": 1,
+    "started_at": "2026-12-18T09:28:19.153439Z",
+    "completed_at": "2026-12-18T09:28:19.189736Z",
+    "duration_seconds": 0.036297,
+    "metadata": {
+      "message": "invoice validation passed"
+    },
+    "created_at": "2026-12-18T09:28:19.153452Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "b2e67640-a794-4123-9710-63cb408b4fa6",
+    "document_id": "e5cd485d-75fd-4c50-9baf-461a1cd50e18",
+    "request_id": "REQ-2026-0001",
+    "stage_name": "item_validation",
+    "status": "completed",
+    "attempt_number": 1,
+    "started_at": "2026-12-18T09:28:21.096236Z",
+    "completed_at": "2026-12-18T09:28:21.114562Z",
+    "duration_seconds": 0.018326,
+    "metadata": {
+      "message": "item validation passed (1 items matched, descriptions matched)"
+    },
+    "created_at": "2026-12-18T09:28:21.096242Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "6b62ffe5-2864-4303-968b-65e39afbdf18",
+    "document_id": "e5cd485d-75fd-4c50-9baf-461a1cd50e18",
+    "request_id": "REQ-2026-0001",
+    "stage_name": "total_amount_validation",
+    "status": "completed",
+    "attempt_number": 1,
+    "started_at": "2026-12-18T09:28:21.145333Z",
+    "completed_at": "2026-12-18T09:28:21.176125Z",
+    "duration_seconds": 0.030792,
+    "metadata": {
+      "message": "total amount validation passed (subtotal: 0.00% rounding difference; tax: 0.00% rounding difference)"
+    },
+    "created_at": "2026-12-18T09:28:21.145340Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "ed47c373-1fd0-4f06-a1e9-8455834dd783",
+    "document_id": "e5cd485d-75fd-4c50-9baf-461a1cd50e18",
+    "request_id": "REQ-2026-0001",
+    "stage_name": "tax_validation",
+    "status": "completed",
+    "attempt_number": 1,
+    "started_at": "2026-12-18T09:28:21.258000Z",
+    "completed_at": "2026-12-18T09:28:21.343341Z",
+    "duration_seconds": 0.085341,
+    "metadata": {
+      "message": "tax validation passed (rate matches PO; amount variance: 0.00%)"
+    },
+    "created_at": "2026-12-18T09:28:21.258009Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "0063d43c-72dd-4750-9c57-afeeecf483f7",
+    "document_id": "e5cd485d-75fd-4c50-9baf-461a1cd50e18",
+    "request_id": "REQ-2026-0001",
+    "stage_name": "final_approval",
+    "status": "completed",
+    "attempt_number": 1,
+    "started_at": "2026-12-18T09:28:21.362222Z",
+    "completed_at": "2026-12-18T09:28:21.390126Z",
+    "duration_seconds": 0.027904,
+    "metadata": {
+      "message": "approved"
+    },
+    "created_at": "2026-12-18T09:28:21.362231Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "54c8b9d8-2005-4cfd-82f6-323c799ec169",
+    "document_id": "e5cd485d-75fd-4c50-9baf-461a1cd50e18",
+    "request_id": "REQ-2026-0001",
+    "stage_name": "po_update",
+    "status": "completed",
+    "attempt_number": 1,
+    "started_at": "2026-12-18T09:28:21.423308Z",
+    "completed_at": "2026-12-18T09:28:21.477269Z",
+    "duration_seconds": 0.053961,
+    "metadata": {
+      "message": "PO updated"
+    },
+    "created_at": "2026-12-18T09:28:21.423316Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "f47ac810-f76e-48f3-9162-5939b8d29664",
+    "document_id": "09ebdbb7-5a2d-455d-bb56-497f6a9bf49c",
+    "request_id": "REQ-2026-0002",
+    "stage_name": "input_validation",
+    "status": "completed",
+    "attempt_number": 1,
+    "started_at": "2026-12-18T09:54:24.096438Z",
+    "completed_at": "2026-12-18T09:54:24.360297Z",
+    "duration_seconds": 0.263859,
+    "metadata": {
+      "message": "file validated; checksum recorded"
+    },
+    "created_at": "2026-12-18T09:54:24.096528Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "4276d367-1db5-483b-ad3f-f16643c3eea5",
+    "document_id": "09ebdbb7-5a2d-455d-bb56-497f6a9bf49c",
+    "request_id": "REQ-2026-0002",
+    "stage_name": "preprocessing",
+    "status": "completed",
+    "attempt_number": 1,
+    "started_at": "2026-12-18T09:54:24.654564Z",
+    "completed_at": "2026-12-18T09:54:24.830097Z",
+    "duration_seconds": 0.175533,
+    "metadata": {
+      "message": "document stored at uploads\\REQ-2026-0002\\backend_design_invoice.pdf"
+    },
+    "created_at": "2026-12-18T09:54:24.654573Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "71593118-2a0b-4f8f-9511-5f7c1631871b",
+    "document_id": "09ebdbb7-5a2d-455d-bb56-497f6a9bf49c",
+    "request_id": "REQ-2026-0002",
+    "stage_name": "extraction",
+    "status": "completed",
+    "attempt_number": 1,
+    "started_at": "2026-12-18T09:54:31.228497Z",
+    "completed_at": "2026-12-18T09:54:31.322458Z",
+    "duration_seconds": 0.093961,
+    "metadata": {
+      "message": "38 fields extracted"
+    },
+    "created_at": "2026-12-18T09:54:31.228509Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "37bccb10-e156-4995-8e6c-d66b9c029e6c",
+    "document_id": "09ebdbb7-5a2d-455d-bb56-497f6a9bf49c",
+    "request_id": "REQ-2026-0002",
+    "stage_name": "confidence_score_check",
+    "status": "completed",
+    "attempt_number": 1,
+    "started_at": "2026-12-18T09:54:31.443958Z",
+    "completed_at": "2026-12-18T09:54:31.709507Z",
+    "duration_seconds": 0.265549,
+    "metadata": {
+      "message": "invoice confidence score 99.0% passed the confidence gate"
+    },
+    "created_at": "2026-12-18T09:54:31.443966Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "b9c4195a-0a2c-4072-9b62-cdf557110d3b",
+    "document_id": "09ebdbb7-5a2d-455d-bb56-497f6a9bf49c",
+    "request_id": "REQ-2026-0002",
+    "stage_name": "extraction_coverage_check",
+    "status": "completed",
+    "attempt_number": 1,
+    "started_at": "2026-12-18T09:54:32.030266Z",
+    "completed_at": "2026-12-18T09:54:32.179007Z",
+    "duration_seconds": 0.148741,
+    "metadata": {
+      "message": "extraction coverage 90.0% passed the coverage gate"
+    },
+    "created_at": "2026-12-18T09:54:32.030273Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "2ccc1502-91f5-4d06-b1a9-546e0dfe14ad",
+    "document_id": "09ebdbb7-5a2d-455d-bb56-497f6a9bf49c",
+    "request_id": "REQ-2026-0002",
+    "stage_name": "required_fields_check",
+    "status": "completed",
+    "attempt_number": 1,
+    "started_at": "2026-12-18T09:54:32.487111Z",
+    "completed_at": "2026-12-18T09:54:32.559303Z",
+    "duration_seconds": 0.072192,
+    "metadata": {
+      "message": "some_missing"
+    },
+    "created_at": "2026-12-18T09:54:32.487118Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "e7d00ad8-8ea6-4a08-a88f-93f2df098cd7",
+    "document_id": "09ebdbb7-5a2d-455d-bb56-497f6a9bf49c",
+    "request_id": "REQ-2026-0002",
+    "stage_name": "deduction_service_call",
+    "status": "completed",
+    "attempt_number": 1,
+    "started_at": "2026-12-18T09:55:04.431777Z",
+    "completed_at": "2026-12-18T09:55:04.570410Z",
+    "duration_seconds": 0.138633,
+    "metadata": {
+      "message": "completed"
+    },
+    "created_at": "2026-12-18T09:55:04.431818Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "e0362cfa-5255-47f6-ac1f-211a45f34c55",
+    "document_id": "09ebdbb7-5a2d-455d-bb56-497f6a9bf49c",
+    "request_id": "REQ-2026-0002",
+    "stage_name": "vendor_validation",
+    "status": "completed",
+    "attempt_number": 1,
+    "started_at": "2026-12-18T09:55:04.870356Z",
+    "completed_at": "2026-12-18T09:55:04.987971Z",
+    "duration_seconds": 0.117615,
+    "metadata": {
+      "message": "vendor 'DEMO - Sliced Invoices' verified successfully"
+    },
+    "created_at": "2026-12-18T09:55:04.870364Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "b3181a6f-ac6b-4c1d-9d7e-e04be5012acc",
+    "document_id": "09ebdbb7-5a2d-455d-bb56-497f6a9bf49c",
+    "request_id": "REQ-2026-0002",
+    "stage_name": "invoice_validation",
+    "status": "completed",
+    "attempt_number": 1,
+    "started_at": "2026-12-18T09:55:05.217847Z",
+    "completed_at": "2026-12-18T09:55:05.385352Z",
+    "duration_seconds": 0.167505,
+    "metadata": {
+      "message": "invoice validation passed"
+    },
+    "created_at": "2026-12-18T09:55:05.217881Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "1aea1ad3-5e25-4450-85a8-cf26166b1d75",
+    "document_id": "09ebdbb7-5a2d-455d-bb56-497f6a9bf49c",
+    "request_id": "REQ-2026-0002",
+    "stage_name": "item_validation",
+    "status": "completed",
+    "attempt_number": 1,
+    "started_at": "2026-12-18T09:55:09.918443Z",
+    "completed_at": "2026-12-18T09:55:09.947218Z",
+    "duration_seconds": 0.028775,
+    "metadata": {
+      "message": "item validation passed (1 items matched, descriptions matched)"
+    },
+    "created_at": "2026-12-18T09:55:09.918455Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "de2be36b-20d6-41b6-8508-606409576c78",
+    "document_id": "09ebdbb7-5a2d-455d-bb56-497f6a9bf49c",
+    "request_id": "REQ-2026-0002",
+    "stage_name": "total_amount_validation",
+    "status": "completed",
+    "attempt_number": 1,
+    "started_at": "2026-12-18T09:55:10.017191Z",
+    "completed_at": "2026-12-18T09:55:10.085279Z",
+    "duration_seconds": 0.068088,
+    "metadata": {
+      "message": "total amount validation passed (total mismatch allowed: variance 0.45%)"
+    },
+    "created_at": "2026-12-18T09:55:10.017211Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "5089a09b-aa1c-473c-b9b7-86acae188975",
+    "document_id": "09ebdbb7-5a2d-455d-bb56-497f6a9bf49c",
+    "request_id": "REQ-2026-0002",
+    "stage_name": "tax_validation",
+    "status": "completed",
+    "attempt_number": 1,
+    "started_at": "2026-12-18T09:55:10.217255Z",
+    "completed_at": "2026-12-18T09:55:10.278996Z",
+    "duration_seconds": 0.061741,
+    "metadata": {
+      "message": "tax validation passed (rate matches PO; amount variance: 0.47%)"
+    },
+    "created_at": "2026-12-18T09:55:10.217261Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "029a50ee-1725-4790-bf1c-2542b2941446",
+    "document_id": "09ebdbb7-5a2d-455d-bb56-497f6a9bf49c",
+    "request_id": "REQ-2026-0002",
+    "stage_name": "final_approval",
+    "status": "completed",
+    "attempt_number": 1,
+    "started_at": "2026-12-18T09:55:10.345258Z",
+    "completed_at": "2026-12-18T09:55:10.448303Z",
+    "duration_seconds": 0.103045,
+    "metadata": {
+      "message": "approved"
+    },
+    "created_at": "2026-12-18T09:55:10.345272Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "128bfca1-d9f0-4cb2-9d73-25b1bd40b952",
+    "document_id": "09ebdbb7-5a2d-455d-bb56-497f6a9bf49c",
+    "request_id": "REQ-2026-0002",
+    "stage_name": "po_update",
+    "status": "completed",
+    "attempt_number": 1,
+    "started_at": "2026-12-18T09:55:10.525886Z",
+    "completed_at": "2026-12-18T09:55:10.683519Z",
+    "duration_seconds": 0.157633,
+    "metadata": {
+      "message": "PO updated"
+    },
+    "created_at": "2026-12-18T09:55:10.525894Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "19f9a4ec-1630-4ad0-9f14-6be6b7879c4a",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "input_validation",
+    "status": "completed",
+    "attempt_number": 1,
+    "started_at": "2026-12-19T08:36:39.297017Z",
+    "completed_at": "2026-12-19T08:36:39.334055Z",
+    "duration_seconds": 0.037038,
+    "metadata": {
+      "message": "file validated; checksum recorded"
+    },
+    "created_at": "2026-12-19T08:36:39.297023Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "b2a7185e-4ba4-4437-af20-e12403554c75",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "preprocessing",
+    "status": "completed",
+    "attempt_number": 1,
+    "started_at": "2026-12-19T08:36:39.431270Z",
+    "completed_at": "2026-12-19T08:36:39.452409Z",
+    "duration_seconds": 0.021139,
+    "metadata": {
+      "message": "document stored at uploads\\REQ-2026-0003\\Invoice.pdf"
+    },
+    "created_at": "2026-12-19T08:36:39.431278Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "8dc9ccde-01bb-40a8-9e56-fd1e1d2ac1bf",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "extraction",
+    "status": "completed",
+    "attempt_number": 1,
+    "started_at": "2026-12-19T08:36:47.079224Z",
+    "completed_at": "2026-12-19T08:36:47.089690Z",
+    "duration_seconds": 0.010466,
+    "metadata": {
+      "message": "38 fields extracted"
+    },
+    "created_at": "2026-12-19T08:36:47.079228Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "217a4f24-4ec3-40f4-8789-31e03a94e2e0",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "confidence_score_check",
+    "status": "completed",
+    "attempt_number": 1,
+    "started_at": "2026-12-19T08:36:47.169624Z",
+    "completed_at": "2026-12-19T08:36:47.198158Z",
+    "duration_seconds": 0.028534,
+    "metadata": {
+      "message": "invoice confidence score 97.0% passed the confidence gate"
+    },
+    "created_at": "2026-12-19T08:36:47.169630Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "f18c3866-000c-4b3b-b216-3c78d2dbc1ae",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "extraction_coverage_check",
+    "status": "completed",
+    "attempt_number": 1,
+    "started_at": "2026-12-19T08:36:47.257699Z",
+    "completed_at": "2026-12-19T08:36:47.283668Z",
+    "duration_seconds": 0.025969,
+    "metadata": {
+      "message": "extraction coverage 88.9% passed the coverage gate"
+    },
+    "created_at": "2026-12-19T08:36:47.257706Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "0ebe67bc-00c1-4109-a3d3-05e78c2553b6",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "required_fields_check",
+    "status": "completed",
+    "attempt_number": 1,
+    "started_at": "2026-12-19T08:36:47.340866Z",
+    "completed_at": "2026-12-19T08:36:47.355524Z",
+    "duration_seconds": 0.014658,
+    "metadata": {
+      "message": "some_missing"
+    },
+    "created_at": "2026-12-19T08:36:47.340873Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "d8c85650-ed57-4e9a-b979-591892fbb394",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "extraction",
+    "status": "failed",
+    "attempt_number": 2,
+    "started_at": "2026-12-19T08:38:52.465256Z",
+    "completed_at": "2026-12-19T08:38:52.539291Z",
+    "duration_seconds": 0.074035,
+    "metadata": {
+      "error_message": "Deduction Service stream failed after 3 attempts: LLM service unavailable after retries; please try again later"
+    },
+    "created_at": "2026-12-19T08:38:52.465260Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "36b0bf20-dfeb-4b25-8d07-6a298e37ca65",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "retry_entry",
+    "status": "completed",
+    "attempt_number": 1,
+    "started_at": "2026-12-19T08:41:04.469243Z",
+    "completed_at": "2026-12-19T08:41:04.492718Z",
+    "duration_seconds": 0.023475,
+    "metadata": {
+      "message": "resuming from extraction"
+    },
+    "created_at": "2026-12-19T08:41:04.469250Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "836e0aa0-4d56-442d-a9e2-9f30e296760e",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "extraction",
+    "status": "completed",
+    "attempt_number": 3,
+    "started_at": "2026-12-19T08:41:10.170135Z",
+    "completed_at": "2026-12-19T08:41:10.180364Z",
+    "duration_seconds": 0.010229,
+    "metadata": {
+      "message": "38 fields extracted"
+    },
+    "created_at": "2026-12-19T08:41:10.170140Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "163a0ed1-239d-4233-a75d-b1e80c2ac093",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "confidence_score_check",
+    "status": "completed",
+    "attempt_number": 2,
+    "started_at": "2026-12-19T08:41:10.214270Z",
+    "completed_at": "2026-12-19T08:41:10.229165Z",
+    "duration_seconds": 0.014895,
+    "metadata": {
+      "message": "invoice confidence score 99.0% passed the confidence gate"
+    },
+    "created_at": "2026-12-19T08:41:10.214275Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "f9647b09-bf6a-4bc4-9d03-cc2f00c62155",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "extraction_coverage_check",
+    "status": "completed",
+    "attempt_number": 2,
+    "started_at": "2026-12-19T08:41:10.273863Z",
+    "completed_at": "2026-12-19T08:41:10.288101Z",
+    "duration_seconds": 0.014238,
+    "metadata": {
+      "message": "extraction coverage 88.9% passed the coverage gate"
+    },
+    "created_at": "2026-12-19T08:41:10.273867Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "31cfe7dc-465e-40b8-827a-0e5b6559de63",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "required_fields_check",
+    "status": "completed",
+    "attempt_number": 2,
+    "started_at": "2026-12-19T08:41:10.342574Z",
+    "completed_at": "2026-12-19T08:41:10.359493Z",
+    "duration_seconds": 0.016919,
+    "metadata": {
+      "message": "some_missing"
+    },
+    "created_at": "2026-12-19T08:41:10.342578Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "49b55105-4500-4281-a771-5d8e1674ee63",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "deduction_service_call",
+    "status": "completed",
+    "attempt_number": 1,
+    "started_at": "2026-12-19T08:42:39.465592Z",
+    "completed_at": "2026-12-19T08:42:39.478868Z",
+    "duration_seconds": 0.013276,
+    "metadata": {
+      "message": "completed"
+    },
+    "created_at": "2026-12-19T08:42:39.465595Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "c07e0c62-ca0b-467c-a5e1-d099ce364c1e",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "vendor_validation",
+    "status": "failed",
+    "attempt_number": 1,
+    "started_at": "2026-12-19T08:42:39.514617Z",
+    "completed_at": "2026-12-19T08:42:39.527495Z",
+    "duration_seconds": 0.012878,
+    "metadata": {
+      "error_message": "Stage requires human_review: email mismatch: extracted 'HELLOBREALLYGREATSITE.COM' vs record 'hellosalitoremsite.com'"
+    },
+    "created_at": "2026-12-19T08:42:39.514621Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "b1782d63-759c-4b54-8165-f1ff6eabaa34",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "invoice_validation",
+    "status": "completed",
+    "attempt_number": 1,
+    "started_at": "2026-12-19T08:42:39.556491Z",
+    "completed_at": "2026-12-19T08:42:39.568349Z",
+    "duration_seconds": 0.011858,
+    "metadata": {
+      "message": "invoice validation passed"
+    },
+    "created_at": "2026-12-19T08:42:39.556495Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "3258278f-85f4-4541-aca0-074ef570cc43",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "item_validation",
+    "status": "completed",
+    "attempt_number": 1,
+    "started_at": "2026-12-19T08:42:43.490032Z",
+    "completed_at": "2026-12-19T08:42:43.504568Z",
+    "duration_seconds": 0.014536,
+    "metadata": {
+      "message": "item validation passed (4 items matched, descriptions matched)"
+    },
+    "created_at": "2026-12-19T08:42:43.490038Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "f4529765-7f9a-4164-902a-93850d06f297",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "total_amount_validation",
+    "status": "failed",
+    "attempt_number": 1,
+    "started_at": "2026-12-19T08:42:43.524240Z",
+    "completed_at": "2026-12-19T08:42:43.537655Z",
+    "duration_seconds": 0.013415,
+    "metadata": {
+      "error_message": "Stage requires human_review: invoice total (4860.0) does not match calculated total from components (5540.0)"
+    },
+    "created_at": "2026-12-19T08:42:43.524243Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "9be52a97-b4be-4e96-a535-ea670ecb977d",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "tax_validation",
+    "status": "completed",
+    "attempt_number": 1,
+    "started_at": "2026-12-19T08:42:43.564937Z",
+    "completed_at": "2026-12-19T08:42:43.587301Z",
+    "duration_seconds": 0.022364,
+    "metadata": {
+      "message": "tax amount validation passed (variance: 0.59%)"
+    },
+    "created_at": "2026-12-19T08:42:43.564940Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "422466a7-9e19-4424-9d54-99c7861c683e",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "final_approval",
+    "status": "completed",
+    "attempt_number": 1,
+    "started_at": "2026-12-19T08:42:43.613309Z",
+    "completed_at": "2026-12-19T08:42:43.627259Z",
+    "duration_seconds": 0.01395,
+    "metadata": {
+      "message": "human_review"
+    },
+    "created_at": "2026-12-19T08:42:43.613314Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "0c380085-06ee-469a-b88b-d2f6ab1c1208",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "review_entry",
+    "status": "completed",
+    "attempt_number": 1,
+    "started_at": "2026-12-19T08:43:08.844587Z",
+    "completed_at": "2026-12-19T08:43:08.863142Z",
+    "duration_seconds": 0.018555,
+    "metadata": {
+      "message": "review=approved stored"
+    },
+    "created_at": "2026-12-19T08:43:08.844591Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "d68d8927-46c0-4402-9cfc-6e1c29415608",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "vendor_validation",
+    "status": "failed",
+    "attempt_number": 2,
+    "started_at": "2026-12-19T08:43:08.908939Z",
+    "completed_at": "2026-12-19T08:43:08.925791Z",
+    "duration_seconds": 0.016852,
+    "metadata": {
+      "error_message": "Stage requires human_review: email mismatch: extracted 'HELLOBREALLYGREATSITE.COM' vs record 'hellosalitoremsite.com'"
+    },
+    "created_at": "2026-12-19T08:43:08.908942Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "3272ec77-8912-4135-a263-2a441d93863c",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "invoice_validation",
+    "status": "completed",
+    "attempt_number": 2,
+    "started_at": "2026-12-19T08:43:08.960264Z",
+    "completed_at": "2026-12-19T08:43:08.975992Z",
+    "duration_seconds": 0.015728,
+    "metadata": {
+      "message": "invoice validation passed"
+    },
+    "created_at": "2026-12-19T08:43:08.960268Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "c2aa1d01-22c2-4195-a0bf-223962f5095b",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "item_validation",
+    "status": "completed",
+    "attempt_number": 2,
+    "started_at": "2026-12-19T08:43:10.620159Z",
+    "completed_at": "2026-12-19T08:43:10.633605Z",
+    "duration_seconds": 0.013446,
+    "metadata": {
+      "message": "item validation passed (4 items matched, descriptions matched)"
+    },
+    "created_at": "2026-12-19T08:43:10.620164Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "826aeae8-fb6d-40df-a574-a35017e804d8",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "total_amount_validation",
+    "status": "failed",
+    "attempt_number": 2,
+    "started_at": "2026-12-19T08:43:10.650793Z",
+    "completed_at": "2026-12-19T08:43:10.667899Z",
+    "duration_seconds": 0.017106,
+    "metadata": {
+      "error_message": "Stage requires human_review: invoice total (4860.0) does not match calculated total from components (5540.0)"
+    },
+    "created_at": "2026-12-19T08:43:10.650799Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "14f850c1-aa32-43ac-b998-e4f0633642d8",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "tax_validation",
+    "status": "completed",
+    "attempt_number": 2,
+    "started_at": "2026-12-19T08:43:10.707470Z",
+    "completed_at": "2026-12-19T08:43:10.727653Z",
+    "duration_seconds": 0.020183,
+    "metadata": {
+      "message": "tax amount validation passed (variance: 0.59%)"
+    },
+    "created_at": "2026-12-19T08:43:10.707474Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "67d46677-8b86-4b3f-9063-66cea7064ecd",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "final_approval",
+    "status": "completed",
+    "attempt_number": 2,
+    "started_at": "2026-12-19T08:43:10.768125Z",
+    "completed_at": "2026-12-19T08:43:10.790695Z",
+    "duration_seconds": 0.02257,
+    "metadata": {
+      "message": "human_review"
+    },
+    "created_at": "2026-12-19T08:43:10.768135Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "beed4b6e-caec-4f4d-9e8d-a51874d88406",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "review_entry",
+    "status": "completed",
+    "attempt_number": 2,
+    "started_at": "2026-12-19T08:47:25.948844Z",
+    "completed_at": "2026-12-19T08:47:25.980733Z",
+    "duration_seconds": 0.031889,
+    "metadata": {
+      "message": "review=approved stored"
+    },
+    "created_at": "2026-12-19T08:47:25.948846Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "ca6c17c7-8fe6-4b90-a78d-43ef38ffe5e8",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "vendor_validation",
+    "status": "failed",
+    "attempt_number": 3,
+    "started_at": "2026-12-19T08:47:26.030177Z",
+    "completed_at": "2026-12-19T08:47:26.064633Z",
+    "duration_seconds": 0.034456,
+    "metadata": {
+      "error_message": "Stage requires human_review: email mismatch: extracted 'HELLOBREALLYGREATSITE.COM' vs record 'hellosalitoremsite.com'"
+    },
+    "created_at": "2026-12-19T08:47:26.030181Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "dcf68977-bac3-4c11-ac82-7d9cd70577a5",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "invoice_validation",
+    "status": "completed",
+    "attempt_number": 3,
+    "started_at": "2026-12-19T08:47:26.119849Z",
+    "completed_at": "2026-12-19T08:47:26.134354Z",
+    "duration_seconds": 0.014505,
+    "metadata": {
+      "message": "invoice validation passed"
+    },
+    "created_at": "2026-12-19T08:47:26.119853Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "c68ce28e-b354-416c-8200-c24944181bc9",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "item_validation",
+    "status": "completed",
+    "attempt_number": 3,
+    "started_at": "2026-12-19T08:47:27.753330Z",
+    "completed_at": "2026-12-19T08:47:27.774610Z",
+    "duration_seconds": 0.02128,
+    "metadata": {
+      "message": "item validation passed (4 items matched, descriptions matched)"
+    },
+    "created_at": "2026-12-19T08:47:27.753334Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "daeac4b7-19df-4be5-b81c-d4a04f2e95a4",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "total_amount_validation",
+    "status": "failed",
+    "attempt_number": 3,
+    "started_at": "2026-12-19T08:47:27.842643Z",
+    "completed_at": "2026-12-19T08:47:27.929525Z",
+    "duration_seconds": 0.086882,
+    "metadata": {
+      "error_message": "Stage requires human_review: invoice total (4860.0) does not match calculated total from components (5540.0)"
+    },
+    "created_at": "2026-12-19T08:47:27.842650Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "9ffefc94-7a6d-4480-a56a-e22e95499bf9",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "tax_validation",
+    "status": "completed",
+    "attempt_number": 3,
+    "started_at": "2026-12-19T08:47:27.989308Z",
+    "completed_at": "2026-12-19T08:47:28.016838Z",
+    "duration_seconds": 0.02753,
+    "metadata": {
+      "message": "tax amount validation passed (variance: 0.59%)"
+    },
+    "created_at": "2026-12-19T08:47:27.989315Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "aa440d7d-d14b-402a-a364-d97934f69a4d",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "final_approval",
+    "status": "completed",
+    "attempt_number": 3,
+    "started_at": "2026-12-19T08:47:28.039442Z",
+    "completed_at": "2026-12-19T08:47:28.061195Z",
+    "duration_seconds": 0.021753,
+    "metadata": {
+      "message": "human_review"
+    },
+    "created_at": "2026-12-19T08:47:28.039449Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "ec9861ac-8387-42b6-83c8-2dab55edcca4",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "review_entry",
+    "status": "completed",
+    "attempt_number": 3,
+    "started_at": "2026-12-19T08:47:33.488583Z",
+    "completed_at": "2026-12-19T08:47:33.506940Z",
+    "duration_seconds": 0.018357,
+    "metadata": {
+      "message": "review=approved stored"
+    },
+    "created_at": "2026-12-19T08:47:33.488588Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "65f7dfb7-74fd-49e9-885a-a31cd0ba63a4",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "vendor_validation",
+    "status": "failed",
+    "attempt_number": 4,
+    "started_at": "2026-12-19T08:47:33.550032Z",
+    "completed_at": "2026-12-19T08:47:33.563992Z",
+    "duration_seconds": 0.01396,
+    "metadata": {
+      "error_message": "Stage requires human_review: email mismatch: extracted 'HELLOBREALLYGREATSITE.COM' vs record 'hellosalitoremsite.com'"
+    },
+    "created_at": "2026-12-19T08:47:33.550037Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "1425bf8b-29e1-440a-a285-1d86e181eca5",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "invoice_validation",
+    "status": "completed",
+    "attempt_number": 4,
+    "started_at": "2026-12-19T08:47:33.589292Z",
+    "completed_at": "2026-12-19T08:47:33.604565Z",
+    "duration_seconds": 0.015273,
+    "metadata": {
+      "message": "invoice validation passed"
+    },
+    "created_at": "2026-12-19T08:47:33.589306Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "82be3aa6-5a63-4966-a68f-62dd8c7c04b4",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "item_validation",
+    "status": "completed",
+    "attempt_number": 4,
+    "started_at": "2026-12-19T08:47:35.117374Z",
+    "completed_at": "2026-12-19T08:47:35.133481Z",
+    "duration_seconds": 0.016107,
+    "metadata": {
+      "message": "item validation passed (4 items matched, descriptions matched)"
+    },
+    "created_at": "2026-12-19T08:47:35.117378Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "c6202a97-acb9-4ed9-a28d-813f79a97576",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "total_amount_validation",
+    "status": "failed",
+    "attempt_number": 4,
+    "started_at": "2026-12-19T08:47:35.150951Z",
+    "completed_at": "2026-12-19T08:47:35.166304Z",
+    "duration_seconds": 0.015353,
+    "metadata": {
+      "error_message": "Stage requires human_review: invoice total (4860.0) does not match calculated total from components (5540.0)"
+    },
+    "created_at": "2026-12-19T08:47:35.150957Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "a709c442-cbff-4413-95cb-2e7c342d587a",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "tax_validation",
+    "status": "completed",
+    "attempt_number": 4,
+    "started_at": "2026-12-19T08:47:35.191167Z",
+    "completed_at": "2026-12-19T08:47:35.207150Z",
+    "duration_seconds": 0.015983,
+    "metadata": {
+      "message": "tax amount validation passed (variance: 0.59%)"
+    },
+    "created_at": "2026-12-19T08:47:35.191171Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "3dbea99e-0b69-4408-be65-3c8f18ecf80c",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "final_approval",
+    "status": "completed",
+    "attempt_number": 4,
+    "started_at": "2026-12-19T08:47:35.234410Z",
+    "completed_at": "2026-12-19T08:47:35.250201Z",
+    "duration_seconds": 0.015791,
+    "metadata": {
+      "message": "human_review"
+    },
+    "created_at": "2026-12-19T08:47:35.234415Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "1d353809-744a-45ec-987f-f2b9b70382fb",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "review_entry",
+    "status": "completed",
+    "attempt_number": 4,
+    "started_at": "2026-12-19T09:15:43.837749Z",
+    "completed_at": "2026-12-19T09:15:43.922710Z",
+    "duration_seconds": 0.084961,
+    "metadata": {
+      "message": "review=approved stored"
+    },
+    "created_at": "2026-12-19T09:15:43.837758Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "39e97def-6df8-40b4-8273-24f5eef1cdac",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "vendor_validation",
+    "status": "failed",
+    "attempt_number": 5,
+    "started_at": "2026-12-19T09:15:44.037337Z",
+    "completed_at": "2026-12-19T09:15:44.087336Z",
+    "duration_seconds": 0.049999,
+    "metadata": {
+      "error_message": "Stage requires human_review: email mismatch: extracted 'HELLOBREALLYGREATSITE.COM' vs record 'hellosalitoremsite.com'"
+    },
+    "created_at": "2026-12-19T09:15:44.037346Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "71bba590-463f-4c8c-bf98-9c364fd8e92e",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "invoice_validation",
+    "status": "completed",
+    "attempt_number": 5,
+    "started_at": "2026-12-19T09:15:44.132408Z",
+    "completed_at": "2026-12-19T09:15:44.158726Z",
+    "duration_seconds": 0.026318,
+    "metadata": {
+      "message": "invoice validation passed"
+    },
+    "created_at": "2026-12-19T09:15:44.132419Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "4f4928f1-551c-44c6-bd08-c3e627219c28",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "item_validation",
+    "status": "completed",
+    "attempt_number": 5,
+    "started_at": "2026-12-19T09:15:46.741659Z",
+    "completed_at": "2026-12-19T09:15:46.762860Z",
+    "duration_seconds": 0.021201,
+    "metadata": {
+      "message": "item validation passed (4 items matched, descriptions matched)"
+    },
+    "created_at": "2026-12-19T09:15:46.741667Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "b07b8658-af9f-46f9-a9ca-5c5781ebe591",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "total_amount_validation",
+    "status": "failed",
+    "attempt_number": 5,
+    "started_at": "2026-12-19T09:15:46.791704Z",
+    "completed_at": "2026-12-19T09:15:46.816136Z",
+    "duration_seconds": 0.024432,
+    "metadata": {
+      "error_message": "Stage requires human_review: invoice total (4860.0) does not match calculated total from components (5540.0)"
+    },
+    "created_at": "2026-12-19T09:15:46.791713Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "767bbe65-e74f-4da8-96f6-c56c57fa7d54",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "tax_validation",
+    "status": "completed",
+    "attempt_number": 5,
+    "started_at": "2026-12-19T09:15:46.862931Z",
+    "completed_at": "2026-12-19T09:15:46.888654Z",
+    "duration_seconds": 0.025723,
+    "metadata": {
+      "message": "tax amount validation passed (variance: 0.59%)"
+    },
+    "created_at": "2026-12-19T09:15:46.862937Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "5badabc6-54a2-42d4-9bbd-525ca66eafa2",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "final_approval",
+    "status": "completed",
+    "attempt_number": 5,
+    "started_at": "2026-12-19T09:15:46.953146Z",
+    "completed_at": "2026-12-19T09:15:46.989526Z",
+    "duration_seconds": 0.03638,
+    "metadata": {
+      "message": "human_review"
+    },
+    "created_at": "2026-12-19T09:15:46.953158Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "6c56e21a-c1f9-43c8-b21f-3894f107c505",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "review_entry",
+    "status": "completed",
+    "attempt_number": 5,
+    "started_at": "2026-12-19T09:25:36.255076Z",
+    "completed_at": "2026-12-19T09:25:36.489651Z",
+    "duration_seconds": 0.234575,
+    "metadata": {
+      "message": "review=approved stored"
+    },
+    "created_at": "2026-12-19T09:25:36.255107Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "5e1cbdc9-2447-4a0f-8d8b-06927bf82be5",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "vendor_validation",
+    "status": "failed",
+    "attempt_number": 6,
+    "started_at": "2026-12-19T09:25:36.623529Z",
+    "completed_at": "2026-12-19T09:25:36.655347Z",
+    "duration_seconds": 0.031818,
+    "metadata": {
+      "error_message": "Stage requires human_review: email mismatch: extracted 'HELLOBREALLYGREATSITE.COM' vs record 'hellosalitoremsite.com'"
+    },
+    "created_at": "2026-12-19T09:25:36.623536Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "50b45e56-84d6-46c7-a5d3-f212835f61f8",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "invoice_validation",
+    "status": "completed",
+    "attempt_number": 6,
+    "started_at": "2026-12-19T09:25:36.707866Z",
+    "completed_at": "2026-12-19T09:25:36.743299Z",
+    "duration_seconds": 0.035433,
+    "metadata": {
+      "message": "invoice validation passed"
+    },
+    "created_at": "2026-12-19T09:25:36.707888Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "32a75d54-0079-459d-be3a-59a8b534b82f",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "item_validation",
+    "status": "completed",
+    "attempt_number": 6,
+    "started_at": "2026-12-19T09:25:38.909170Z",
+    "completed_at": "2026-12-19T09:25:38.937928Z",
+    "duration_seconds": 0.028758,
+    "metadata": {
+      "message": "item validation passed (4 items matched, descriptions matched)"
+    },
+    "created_at": "2026-12-19T09:25:38.909181Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "af4b9e97-6037-4ad2-93df-7b75a2d01821",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "total_amount_validation",
+    "status": "failed",
+    "attempt_number": 6,
+    "started_at": "2026-12-19T09:25:38.963584Z",
+    "completed_at": "2026-12-19T09:25:38.980894Z",
+    "duration_seconds": 0.01731,
+    "metadata": {
+      "error_message": "Stage requires human_review: invoice total (4860.0) does not match calculated total from components (5540.0)"
+    },
+    "created_at": "2026-12-19T09:25:38.963593Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "32f625c1-2a20-4446-81a8-d500d86b822b",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "tax_validation",
+    "status": "completed",
+    "attempt_number": 6,
+    "started_at": "2026-12-19T09:25:39.024796Z",
+    "completed_at": "2026-12-19T09:25:39.051924Z",
+    "duration_seconds": 0.027128,
+    "metadata": {
+      "message": "tax amount validation passed (variance: 0.59%)"
+    },
+    "created_at": "2026-12-19T09:25:39.024806Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "6b706238-967b-495b-9be6-7366d4e59231",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "final_approval",
+    "status": "completed",
+    "attempt_number": 6,
+    "started_at": "2026-12-19T09:25:39.098945Z",
+    "completed_at": "2026-12-19T09:25:39.127768Z",
+    "duration_seconds": 0.028823,
+    "metadata": {
+      "message": "human_review"
+    },
+    "created_at": "2026-12-19T09:25:39.098961Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "f0c8d7e7-ecec-481d-9993-67780aa4f022",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "review_entry",
+    "status": "completed",
+    "attempt_number": 6,
+    "started_at": "2026-12-19T09:28:11.937430Z",
+    "completed_at": "2026-12-19T09:28:11.958377Z",
+    "duration_seconds": 0.020947,
+    "metadata": {
+      "message": "review=approved stored"
+    },
+    "created_at": "2026-12-19T09:28:11.937435Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "a747c1dd-7ac2-48c1-bda2-6b1910991429",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "vendor_validation",
+    "status": "failed",
+    "attempt_number": 7,
+    "started_at": "2026-12-19T09:28:12.027613Z",
+    "completed_at": "2026-12-19T09:28:12.054398Z",
+    "duration_seconds": 0.026785,
+    "metadata": {
+      "error_message": "Stage requires human_review: email mismatch: extracted 'HELLOBREALLYGREATSITE.COM' vs record 'hellosalitoremsite.com'"
+    },
+    "created_at": "2026-12-19T09:28:12.027617Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "4bd637b3-af8d-4dda-a95b-9a1f065e4759",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "invoice_validation",
+    "status": "completed",
+    "attempt_number": 7,
+    "started_at": "2026-12-19T09:28:12.083524Z",
+    "completed_at": "2026-12-19T09:28:12.100026Z",
+    "duration_seconds": 0.016502,
+    "metadata": {
+      "message": "invoice validation passed"
+    },
+    "created_at": "2026-12-19T09:28:12.083533Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "779e178d-937d-4616-8b69-c2fc6a404713",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "item_validation",
+    "status": "completed",
+    "attempt_number": 7,
+    "started_at": "2026-12-19T09:28:13.839460Z",
+    "completed_at": "2026-12-19T09:28:13.902996Z",
+    "duration_seconds": 0.063536,
+    "metadata": {
+      "message": "item validation passed (4 items matched, descriptions matched)"
+    },
+    "created_at": "2026-12-19T09:28:13.839470Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "6348d17e-46d3-4260-b6fa-3f974e81527e",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "total_amount_validation",
+    "status": "failed",
+    "attempt_number": 7,
+    "started_at": "2026-12-19T09:28:14.008332Z",
+    "completed_at": "2026-12-19T09:28:14.034008Z",
+    "duration_seconds": 0.025676,
+    "metadata": {
+      "error_message": "Stage requires human_review: invoice total (4860.0) does not match calculated total from components (5540.0)"
+    },
+    "created_at": "2026-12-19T09:28:14.008343Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "618041b3-42b2-419a-be2d-cd094616d34d",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "tax_validation",
+    "status": "completed",
+    "attempt_number": 7,
+    "started_at": "2026-12-19T09:28:14.082544Z",
+    "completed_at": "2026-12-19T09:28:14.104470Z",
+    "duration_seconds": 0.021926,
+    "metadata": {
+      "message": "tax amount validation passed (variance: 0.59%)"
+    },
+    "created_at": "2026-12-19T09:28:14.082549Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "2a602271-b3f8-4883-aeac-38074674ad17",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "final_approval",
+    "status": "completed",
+    "attempt_number": 7,
+    "started_at": "2026-12-19T09:28:14.142294Z",
+    "completed_at": "2026-12-19T09:28:14.164618Z",
+    "duration_seconds": 0.022324,
+    "metadata": {
+      "message": "human_review"
+    },
+    "created_at": "2026-12-19T09:28:14.142300Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "e7f6c707-049b-4b3c-a6c0-24d23c401bb3",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "review_entry",
+    "status": "completed",
+    "attempt_number": 7,
+    "started_at": "2026-12-19T09:42:44.006602Z",
+    "completed_at": "2026-12-19T09:42:44.101736Z",
+    "duration_seconds": 0.095134,
+    "metadata": {
+      "message": "review=approved stored"
+    },
+    "created_at": "2026-12-19T09:42:44.006609Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "31c61dad-044b-4c5e-8c9f-74cb43fc1196",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "vendor_validation",
+    "status": "failed",
+    "attempt_number": 8,
+    "started_at": "2026-12-19T09:42:44.198142Z",
+    "completed_at": "2026-12-19T09:42:44.218413Z",
+    "duration_seconds": 0.020271,
+    "metadata": {
+      "error_message": "Stage requires human_review: email mismatch: extracted 'HELLOBREALLYGREATSITE.COM' vs record 'hellosalitoremsite.com'"
+    },
+    "created_at": "2026-12-19T09:42:44.198150Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "7970a0a2-b29f-435f-b2d4-f2c62ce187d5",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "invoice_validation",
+    "status": "completed",
+    "attempt_number": 8,
+    "started_at": "2026-12-19T09:42:44.250270Z",
+    "completed_at": "2026-12-19T09:42:44.264470Z",
+    "duration_seconds": 0.0142,
+    "metadata": {
+      "message": "invoice validation passed"
+    },
+    "created_at": "2026-12-19T09:42:44.250276Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "6debb920-ecc6-4a55-a1c5-c5ad5cd6e55b",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "item_validation",
+    "status": "completed",
+    "attempt_number": 8,
+    "started_at": "2026-12-19T09:42:45.763820Z",
+    "completed_at": "2026-12-19T09:42:45.783962Z",
+    "duration_seconds": 0.020142,
+    "metadata": {
+      "message": "item validation passed (4 items matched, descriptions matched)"
+    },
+    "created_at": "2026-12-19T09:42:45.763827Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "8924e747-23e5-45ff-95ea-d158f88fed58",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "total_amount_validation",
+    "status": "failed",
+    "attempt_number": 8,
+    "started_at": "2026-12-19T09:42:45.800318Z",
+    "completed_at": "2026-12-19T09:42:45.813943Z",
+    "duration_seconds": 0.013625,
+    "metadata": {
+      "error_message": "Stage requires human_review: invoice total (4860.0) does not match calculated total from components (5540.0)"
+    },
+    "created_at": "2026-12-19T09:42:45.800322Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "3958a22b-2e16-4a8b-9eab-ead0701e287f",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "tax_validation",
+    "status": "completed",
+    "attempt_number": 8,
+    "started_at": "2026-12-19T09:42:45.844154Z",
+    "completed_at": "2026-12-19T09:42:45.868490Z",
+    "duration_seconds": 0.024336,
+    "metadata": {
+      "message": "tax amount validation passed (variance: 0.59%)"
+    },
+    "created_at": "2026-12-19T09:42:45.844159Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "c3dfe12b-9eff-4785-8cb0-523246ae24ec",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "final_approval",
+    "status": "completed",
+    "attempt_number": 8,
+    "started_at": "2026-12-19T09:42:45.895870Z",
+    "completed_at": "2026-12-19T09:42:45.912138Z",
+    "duration_seconds": 0.016268,
+    "metadata": {
+      "message": "human_review"
+    },
+    "created_at": "2026-12-19T09:42:45.895882Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "432b3653-3a74-4f5d-a6e4-82929e11464e",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "review_entry",
+    "status": "completed",
+    "attempt_number": 8,
+    "started_at": "2026-12-19T09:47:49.750097Z",
+    "completed_at": "2026-12-19T09:47:49.770722Z",
+    "duration_seconds": 0.020625,
+    "metadata": {
+      "message": "review=approved stored"
+    },
+    "created_at": "2026-12-19T09:47:49.750099Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "c1b3747c-5ace-4d12-8337-33a7a65bad8e",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "final_approval",
+    "status": "completed",
+    "attempt_number": 9,
+    "started_at": "2026-12-19T09:47:49.812629Z",
+    "completed_at": "2026-12-19T09:47:49.828670Z",
+    "duration_seconds": 0.016041,
+    "metadata": {
+      "message": "approved by human reviewer"
+    },
+    "created_at": "2026-12-19T09:47:49.812632Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "37e0a557-5a58-4d5c-883f-3b79e36cdada",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "vendor_validation",
+    "status": "failed",
+    "attempt_number": 9,
+    "started_at": "2026-12-19T09:47:49.875889Z",
+    "completed_at": "2026-12-19T09:47:49.896939Z",
+    "duration_seconds": 0.02105,
+    "metadata": {
+      "error_message": "Stage requires human_review: email mismatch: extracted 'HELLOBREALLYGREATSITE.COM' vs record 'hellosalitoremsite.com'"
+    },
+    "created_at": "2026-12-19T09:47:49.875898Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "70bc84d8-fc23-48c8-8996-e7012070b1cc",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "invoice_validation",
+    "status": "completed",
+    "attempt_number": 9,
+    "started_at": "2026-12-19T09:47:49.928292Z",
+    "completed_at": "2026-12-19T09:47:49.945799Z",
+    "duration_seconds": 0.017507,
+    "metadata": {
+      "message": "invoice validation passed"
+    },
+    "created_at": "2026-12-19T09:47:49.928296Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "53539f59-46c9-4f8e-9914-4259aa72fef3",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "item_validation",
+    "status": "completed",
+    "attempt_number": 9,
+    "started_at": "2026-12-19T09:47:51.626197Z",
+    "completed_at": "2026-12-19T09:47:51.639109Z",
+    "duration_seconds": 0.012912,
+    "metadata": {
+      "message": "item validation passed (4 items matched, descriptions matched)"
+    },
+    "created_at": "2026-12-19T09:47:51.626202Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "335d546d-f457-420a-bc9d-902fbfe46e70",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "total_amount_validation",
+    "status": "failed",
+    "attempt_number": 9,
+    "started_at": "2026-12-19T09:47:51.659843Z",
+    "completed_at": "2026-12-19T09:47:51.673497Z",
+    "duration_seconds": 0.013654,
+    "metadata": {
+      "error_message": "Stage requires human_review: invoice total (4860.0) does not match calculated total from components (5540.0)"
+    },
+    "created_at": "2026-12-19T09:47:51.659848Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "e48aadf3-5640-440b-bb71-6e5371d2b42b",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "tax_validation",
+    "status": "completed",
+    "attempt_number": 9,
+    "started_at": "2026-12-19T09:47:51.700021Z",
+    "completed_at": "2026-12-19T09:47:51.716698Z",
+    "duration_seconds": 0.016677,
+    "metadata": {
+      "message": "tax amount validation passed (variance: 0.59%)"
+    },
+    "created_at": "2026-12-19T09:47:51.700024Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "01914de9-f0fe-483c-bee3-aa6c35051862",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "final_approval",
+    "status": "completed",
+    "attempt_number": 10,
+    "started_at": "2026-12-19T09:47:51.746334Z",
+    "completed_at": "2026-12-19T09:47:51.765351Z",
+    "duration_seconds": 0.019017,
+    "metadata": {
+      "message": "human_review"
+    },
+    "created_at": "2026-12-19T09:47:51.746338Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "46de0ac1-9eb5-44d1-9b7a-d1e617dd0de7",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "review_entry",
+    "status": "completed",
+    "attempt_number": 9,
+    "started_at": "2026-12-19T10:02:26.937824Z",
+    "completed_at": "2026-12-19T10:02:27.045033Z",
+    "duration_seconds": 0.107209,
+    "metadata": {
+      "message": "review=approved stored"
+    },
+    "created_at": "2026-12-19T10:02:26.937828Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "74210ffe-ddb0-4b9a-8fad-66339fb6b9fe",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "final_approval",
+    "status": "completed",
+    "attempt_number": 11,
+    "started_at": "2026-12-19T10:02:27.082953Z",
+    "completed_at": "2026-12-19T10:02:27.113254Z",
+    "duration_seconds": 0.030301,
+    "metadata": {
+      "message": "approved by human reviewer"
+    },
+    "created_at": "2026-12-19T10:02:27.082959Z",
+    "created_by": "system"
+  },
+  {
+    "stage_id": "6425256a-f369-47f7-bf0f-1cb302f7dad6",
+    "document_id": "56903a3b-9066-4e92-9073-7fa0faf457f4",
+    "request_id": "REQ-2026-0003",
+    "stage_name": "po_update",
+    "status": "completed",
+    "attempt_number": 1,
+    "started_at": "2026-12-19T10:02:27.146191Z",
+    "completed_at": "2026-12-19T10:02:27.162303Z",
+    "duration_seconds": 0.016112,
+    "metadata": {
+      "message": "PO updated"
+    },
+    "created_at": "2026-12-19T10:02:27.146194Z",
+    "created_by": "system"
+  }
+]
